@@ -1,7 +1,7 @@
 """One-line text from a cat at 3 A.M."""
 
 LINE = (
-    "update: the hallway shadow moved. i have hidden your left shoe "
+    "update: the hallway shadow moved again. i have hidden your left shoe "
     "as evidence. come home immediately. — management"
 )
 
